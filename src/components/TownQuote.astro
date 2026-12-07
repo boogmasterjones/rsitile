@@ -1,0 +1,36 @@
+---
+// The quote form high on a town page, right after the hero (SITE_RULES: form high on service and town pages; Fins does the same).
+// It reuses the live "quote-request" Netlify form, so every lead still lands in the same form and Hubert webhook.
+import QuoteForm from './QuoteForm.astro';
+import { phoneHref, site } from '../lib/site';
+
+interface Props { city: string }
+const { city } = Astro.props;
+const phone = site.business.phone;
+---
+
+<section class="section section--mid town-quote" id="contact" aria-labelledby="town-quote-h">
+  <div class="container">
+    <div class="two-col">
+      <div class="content-block">
+        <span class="eyebrow">Free Estimate</span>
+        <h2 id="town-quote-h">Get a Free Tile Quote in {city}</h2>
+        <p>Tell us about your job. It takes about a minute. We will call you back to set up a free estimate at your {city} home.</p>
+        <ol class="q-list">
+          <li><b>01</b>Call or send the form</li>
+          <li><b>02</b>Free estimate at your home</li>
+          <li><b>03</b>Written quote and a start date</li>
+          <li><b>04</b>We set the tile and walk you through it</li>
+        </ol>
+        <a class="q-call" href={phoneHref(phone)} data-cta="town_quote"><span>Rather talk it through?</span><strong>{phone}</strong></a>
+      </div>
+      <div class="form">
+        <div class="quote-form-head">
+          <h3>Request a Quote</h3>
+          <p>We will get back to you to set up your free estimate.</p>
+        </div>
+        <QuoteForm />
+      </div>
+    </div>
+  </div>
+</section>

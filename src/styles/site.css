@@ -1109,3 +1109,20 @@ main > :is(h2,h3,p,ul,ol) a:not(.btn){color:var(--umber);text-decoration:underli
 .sms-copy .sms-legal{margin:0 0 6px;padding:0;font:inherit;color:inherit;max-width:none}
 .sms-copy .sms-links{display:inline-flex;flex-wrap:wrap;align-items:center;column-gap:.45em;min-height:44px}
 .sms-copy .sms-more[open]+.sms-links{display:none}
+
+/* Town pages: the quote form high on the page, on the light stone band right after the dark hero (2026-12-06) */
+.town-quote .two-col{grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:start}
+.town-quote .content-block p{font-size:18px}
+.town-quote .content-block h2{margin-top:10px}
+.town-quote .content-block .q-list{gap:0}
+.town-quote .content-block .q-list li{padding-left:0}
+.town-quote .content-block .q-list li::before{content:none}
+.town-quote .q-list{margin:26px 0 30px;border-top-color:rgba(122,90,40,.35)}
+.town-quote .q-list li{color:var(--ink);border-bottom-color:rgba(122,90,40,.35)}
+.town-quote .q-list li b{color:var(--umber)}
+.town-quote .q-call span{color:var(--muted)}
+.town-quote .q-call strong{color:var(--ink);font-size:40px}
+.town-quote .q-call:hover strong{color:var(--umber)}
+.town-quote .form{box-shadow:0 0 0 1px var(--brass),0 40px 70px -34px rgba(35,26,15,.55)}
+@media (max-width:1180px){.town-quote .two-col{grid-template-columns:1fr;gap:36px}}
+@media (max-width:760px){.town-quote .content-block p{font-size:16.5px}.town-quote .q-list{display:none}.town-quote .q-call strong{font-size:32px}.town-quote .form{padding:28px 20px 24px}}

@@ -7,8 +7,8 @@ import Icon from '../components/Icon.astro';
 import { canonicalUrl, phoneHref, site } from '../lib/site';
 import { serializeJsonLd } from '../lib/schema';
 
-interface Props { title: string; description: string; image?: string; noindex?: boolean; ogType?: 'website' | 'article'; jsonLd?: Record<string, unknown>[]; bodyClass?: string; home?: boolean; footerCta?: boolean; }
-const { title, description, image, noindex = false, ogType = 'website', jsonLd = [], bodyClass, home = false, footerCta = true } = Astro.props;
+interface Props { title: string; description: string; image?: string; noindex?: boolean; formOnPage?: boolean; ogType?: 'website' | 'article'; jsonLd?: Record<string, unknown>[]; bodyClass?: string; home?: boolean; footerCta?: boolean; }
+const { title, description, image, noindex = false, formOnPage = false, ogType = 'website', jsonLd = [], bodyClass, home = false, footerCta = true } = Astro.props;
 const canonical = canonicalUrl(Astro.url.pathname);
 const ogImage = `${site.site.url}${image ?? site.site.defaultOgImage}`;
 const gaId = site.site.gaMeasurementId;
@@ -53,7 +53,7 @@ const tel = phoneHref(site.business.phone);
     <Footer home={home} cta={footerCta} />
     <nav class="callbar" data-callbar aria-label="Quick contact">
       <a class="btn btn-call" href={tel} data-cta="call_bar"><Icon name="phone" />Call now</a>
-      <a class="btn btn-ghost" href={home ? '#contact' : '/#contact'}>Free estimate</a>
+      <a class="btn btn-ghost" href={home || formOnPage ? '#contact' : '/#contact'}>Free estimate</a>
     </nav>
     <script is:inline src="/js/main.js" defer></script>
   </body>
