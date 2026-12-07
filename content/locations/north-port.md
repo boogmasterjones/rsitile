@@ -7,6 +7,9 @@ summary: "We put in bathroom, kitchen, floor, shower, and lanai tile all over No
 order: 3
 city: "North Port"
 region: "FL"
+population: "74,793 (2020 Census)"
+nearby: ["port-charlotte", "venice"]
+updatedAt: 2026-12-06
 faqs:
   - question: "Do you tile brand-new homes in North Port?"
     answer: "Yes. Whole-home tile in new homes is one of our most common jobs in North Port. Lots of this city was built in the last few years."
@@ -14,8 +17,8 @@ faqs:
     answer: "Yes. We often put porcelain, ceramic, and LVP floors all through a new North Port home. We do it as one well-planned job. We do the bathroom, kitchen, and lanai tile too."
   - question: "Are your tile estimates in North Port free?"
     answer: "Yes. Each estimate in North Port is free. It comes with a written quote. Call (941) 229-8282 or ask for an estimate online to get started."
-  - question: "Can you take out my old floor and level the base before new tile goes in?"
-    answer: "Yes. Taking out old floors and leveling the base are part of our services. Our own crew does the tear-out, setting, and grout. This prep is common in older parts of North Port, where people are swapping out old floors. Your free written quote lists the tear-out and leveling work before we start."
+  - question: "Can you take out my old floor and level the base first?"
+    answer: "Yes. Taking out old floors and leveling the base are part of our services. Our own crew does the tear-out, setting, and grout. This prep is common in older parts of North Port. People there often swap out old floors. Your free written quote lists the tear-out and leveling work before we start."
 ---
 
 <section class="hero page-hero">
@@ -25,15 +28,19 @@ faqs:
         <span class="hero-eyebrow">Licensed &amp; Insured · Free Estimates</span>
         <h1>Tile Installer in North Port, FL</h1>
         <p class="hero-lede">We put in bathroom, kitchen, floor, shower, and lanai tile all over North Port. It is one of the fastest growing cities in Florida.</p>
-        <p class="last-updated">Last updated: August 12, 2026</p>
+        <p class="last-updated">Last updated: December 6, 2026</p>
         <div class="hero-actions">
-          <a class="btn btn-gold" href="tel:+19412298282">Call (941) 229-8282</a>
+          <a class="btn btn-gold" href="tel:+19412298282" data-cta="town_hero">Call (941) 229-8282</a>
           <a class="btn btn-outline" href="/schedule">Or Schedule A Later Call</a>
         </div>
         <div class="trust-badges">
           <span class="trust-badge">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="m9 12 2 2 4-4"></path></svg>
             150+ North Port Tile Projects Completed
+          </span>
+          <span class="trust-badge">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="m9 12 2 2 4-4"></path></svg>
+            30+ Years · Family-Owned
           </span>
         </div>
       </div>
@@ -47,6 +54,8 @@ faqs:
           <h2>Tile for New Homes &amp; Growing Neighborhoods in North Port</h2>
           <p>For years, this has been one of the fastest growing cities in Florida. So lots of new homes here need whole-home tile for the first time. There are older neighborhoods too. People there are updating bathrooms, kitchens, and floors. We have put in tile in both kinds of homes in North Port. We plan full-home floors in new builds. We do smaller remodels in older homes.</p>
           <p>Much of the growth in North Port is in planned towns like Wellen Park. It is also in the West Villages area around it. New homes there need whole-home tile from the studs out. That often means big porcelain plank floors, walk-in showers, and kitchen backsplashes. We do it all as one well-planned job. In the older parts of North Port, people more often update one bathroom or kitchen. They don't redo the floors of a whole house. We do both kinds of jobs with the same licensed and insured crew. You get the same clear, written estimate.</p>
+          <p>North Port had about 75,000 people in 2020. The city began in 1959 as North Port Charlotte. It dropped "Charlotte" from its name in 1974. Today the Braves hold spring training at CoolToday Park in Wellen Park. Warm Mineral Springs and Myakkahatchee Creek Park are here too.</p>
+          <p>Hurricane Ian brought bad floods to parts of North Port in 2022. Many homes needed new floors after the water went down. Tile stands up to water far better than carpet. That is one reason so many people here pick tile floors now.</p>
           <p>Your home may be new or old. Either way, our own crew does the work. We tear out, or lay out a new build. We prep the base, set, and grout. You get a clear, written list of the work before we start.</p>
         </div>
         <picture><source type="image/webp" srcset="/images/work/hero-slab-shower-800w.webp 800w, /images/work/hero-slab-shower.webp 827w" sizes="(max-width: 760px) 100vw, 40vw"><img src="/images/work/hero-slab-shower.jpg" alt="Marble-look slab shower walls with a circle mosaic floor" width="827" height="1600" loading="lazy" decoding="async"></picture>
@@ -58,7 +67,7 @@ faqs:
       <h2>Questions About Your North Port Tile Project?</h2>
       <p>Call us or ask for an estimate online. Ask us anything about tile work in North Port. We're happy to help.</p>
       <div class="cta-actions">
-        <a class="btn btn-gold" href="tel:+19412298282">Call (941) 229-8282</a>
+        <a class="btn btn-gold" href="tel:+19412298282" data-cta="town_body">Call (941) 229-8282</a>
         <a class="btn btn-outline" href="/schedule">Or Schedule A Later Call</a>
       </div>
     </div>
@@ -141,7 +150,7 @@ faqs:
         </a>
       </div>
       <div class="section-cta">
-        <a class="btn btn-gold" href="tel:+19412298282">Call (941) 229-8282</a>
+        <a class="btn btn-gold" href="tel:+19412298282" data-cta="town_body">Call (941) 229-8282</a>
         <a class="btn btn-primary" href="/schedule">Or Schedule A Later Call</a>
       </div>
     </div>
@@ -163,7 +172,11 @@ faqs:
         </details>
         <details class="faq-item">
           <summary>Are your tile estimates in North Port free?</summary>
-          <p>Yes. Each estimate in North Port is free. It comes with a written quote. Call <a href="tel:+19412298282">(941) 229-8282</a> or ask for an estimate online to get started.</p>
+          <p>Yes. Each estimate in North Port is free. It comes with a written quote. Call <a href="tel:+19412298282" data-cta="town_body">(941) 229-8282</a> or ask for an estimate online to get started.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Can you take out my old floor and level the base first?</summary>
+          <p>Yes. Taking out old floors and leveling the base are part of our services. Our own crew does the tear-out, setting, and grout. This prep is common in older parts of North Port. People there often swap out old floors. Your free written quote lists the tear-out and leveling work before we start.</p>
         </details>
       </div>
     </div>
@@ -207,7 +220,7 @@ faqs:
       <h2>Ready to Start Your North Port Tile Project?</h2>
       <p>Get a free estimate from a licensed tile crew in Southwest Florida. You never have to hire us.</p>
       <div class="cta-actions">
-        <a class="btn btn-gold" href="tel:+19412298282">Call (941) 229-8282</a>
+        <a class="btn btn-gold" href="tel:+19412298282" data-cta="town_body">Call (941) 229-8282</a>
         <a class="btn btn-outline" href="/schedule">Or Schedule A Later Call</a>
       </div>
     </div>
@@ -226,7 +239,7 @@ faqs:
           <li>Floor tile: porcelain, ceramic, stone, and LVP</li>
           <li>Lanai, patio, and pool deck tile for North Port homes</li>
         </ul>
-        <p>We are a top-rated, 5-star tile contractor. We serve North Port and all of Southwest Florida. We are licensed and insured. Each tile job in North Port gets a free estimate. Call (941) 229-8282 to book your free North Port tile estimate today.</p>
+        <p>We are 5-star rated on Google. We have done 1,000+ tile jobs. We serve North Port and all of Southwest Florida. We are licensed and insured. Each tile job in North Port gets a free estimate. Call (941) 229-8282 to book your free North Port tile estimate today.</p>
       </div>
     </div>
   </section>

@@ -7,6 +7,9 @@ summary: "We put in bathroom, kitchen, floor, shower, and lanai tile all over Pu
 order: 5
 city: "Punta Gorda"
 region: "FL"
+population: "19,471 (2020 Census)"
+nearby: ["port-charlotte", "cape-coral"]
+updatedAt: 2026-12-06
 faqs:
   - question: "Do you put in tile in Punta Gorda Isles homes on the water?"
     answer: "Yes. We often work in Punta Gorda Isles and other canal and harbor areas. There, tile that handles damp air matters even more than usual. So does sealing out water the right way."
@@ -23,15 +26,19 @@ faqs:
         <span class="hero-eyebrow">Licensed &amp; Insured · Free Estimates</span>
         <h1>Tile Installer in Punta Gorda, FL</h1>
         <p class="hero-lede">We put in bathroom, kitchen, floor, shower, and lanai tile all over Punta Gorda. We work from the historic downtown to the canals of Punta Gorda Isles.</p>
-        <p class="last-updated">Last updated: August 12, 2026</p>
+        <p class="last-updated">Last updated: December 6, 2026</p>
         <div class="hero-actions">
-          <a class="btn btn-gold" href="tel:+19412298282">Call (941) 229-8282</a>
+          <a class="btn btn-gold" href="tel:+19412298282" data-cta="town_hero">Call (941) 229-8282</a>
           <a class="btn btn-outline" href="/schedule">Or Schedule A Later Call</a>
         </div>
         <div class="trust-badges">
           <span class="trust-badge">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="m9 12 2 2 4-4"></path></svg>
             200+ Punta Gorda Tile Projects Completed
+          </span>
+          <span class="trust-badge">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="m9 12 2 2 4-4"></path></svg>
+            30+ Years · Family-Owned
           </span>
         </div>
       </div>
@@ -44,6 +51,8 @@ faqs:
         <div class="content-block">
           <h2>Tile for Punta Gorda Homes on the Water &amp; Historic Homes</h2>
           <p>There are two very different kinds of homes in Punta Gorda. First, there are historic homes near downtown and the Charlotte Harbor water. Then there are the canal homes of Punta Gorda Isles. Many newer homes went up after Hurricane Charley too. We have put in tile in both kinds. In older homes, we match the tile that is there. In newer homes on the water, we build full bathrooms, kitchens, and lanais.</p>
+          <p>Punta Gorda is a small city of about 19,000 people. It sits where the Peace River meets Charlotte Harbor. In 1959, builders began to dig Punta Gorda Isles. They dug about 55 miles of canals. Burnt Store Isles came later. That is why so many homes here sit on the water.</p>
+          <p>Hurricane Charley hit the city hard in 2004. Many homes and shops were rebuilt after it. The Harborwalk and the Laishley Park marina came after the storm too. Homes rebuilt after Charley are close to 20 years old now. Many of their floors and showers are ready for a fresh look.</p>
           <p>Homes on the canals and harbor get more damp and salt air than homes inland. So on each Punta Gorda job, we pick tile that handles damp air. We seal out water the right way. And we do the same tear-out, layout, setting, and grout as on any tile job.</p>
           <p>There are miles of canals in Punta Gorda Isles. So many of our jobs here are homes on the water. In those homes, a good seal matters as much as the finished look. That goes double for showers, tub walls, and lanai tile. They are around damp air all the time. In the historic downtown, older homes often need careful tile matching. That comes up when people add on or redo a room. The newer homes in the rest of Punta Gorda need whole-home floors from scratch. Your home may be old or new, by the water or not. Either way, our licensed and insured crew does the same steps. We go from tear-out to grout on each job.</p>
         </div>
@@ -56,7 +65,7 @@ faqs:
       <h2>Questions About Your Punta Gorda Tile Project?</h2>
       <p>Call us or ask for an estimate online. Ask us anything about tile work in Punta Gorda. We're happy to help.</p>
       <div class="cta-actions">
-        <a class="btn btn-gold" href="tel:+19412298282">Call (941) 229-8282</a>
+        <a class="btn btn-gold" href="tel:+19412298282" data-cta="town_body">Call (941) 229-8282</a>
         <a class="btn btn-outline" href="/schedule">Or Schedule A Later Call</a>
       </div>
     </div>
@@ -139,7 +148,7 @@ faqs:
         </a>
       </div>
       <div class="section-cta">
-        <a class="btn btn-gold" href="tel:+19412298282">Call (941) 229-8282</a>
+        <a class="btn btn-gold" href="tel:+19412298282" data-cta="town_body">Call (941) 229-8282</a>
         <a class="btn btn-primary" href="/schedule">Or Schedule A Later Call</a>
       </div>
     </div>
@@ -161,7 +170,7 @@ faqs:
         </details>
         <details class="faq-item">
           <summary>Are your tile estimates in Punta Gorda free?</summary>
-          <p>Yes. Each estimate in Punta Gorda is free. It comes with a written quote. Call <a href="tel:+19412298282">(941) 229-8282</a> or ask for an estimate online to get started.</p>
+          <p>Yes. Each estimate in Punta Gorda is free. It comes with a written quote. Call <a href="tel:+19412298282" data-cta="town_body">(941) 229-8282</a> or ask for an estimate online to get started.</p>
         </details>
       </div>
     </div>
@@ -205,7 +214,7 @@ faqs:
       <h2>Ready to Start Your Punta Gorda Tile Project?</h2>
       <p>Get a free estimate from a licensed tile crew in Southwest Florida. You never have to hire us.</p>
       <div class="cta-actions">
-        <a class="btn btn-gold" href="tel:+19412298282">Call (941) 229-8282</a>
+        <a class="btn btn-gold" href="tel:+19412298282" data-cta="town_body">Call (941) 229-8282</a>
         <a class="btn btn-outline" href="/schedule">Or Schedule A Later Call</a>
       </div>
     </div>
@@ -224,7 +233,7 @@ faqs:
           <li>Floor tile: porcelain, ceramic, stone, and LVP</li>
           <li>Lanai, patio, and pool deck tile for Punta Gorda homes on the water</li>
         </ul>
-        <p>We are a top-rated, 5-star tile contractor. We serve Punta Gorda and all of Southwest Florida. We are licensed and insured. Each tile job in Punta Gorda gets a free estimate. Call (941) 229-8282 to book your free Punta Gorda tile estimate today.</p>
+        <p>We are 5-star rated on Google. We have done 1,000+ tile jobs. We serve Punta Gorda and all of Southwest Florida. We are licensed and insured. Each tile job in Punta Gorda gets a free estimate. Call (941) 229-8282 to book your free Punta Gorda tile estimate today.</p>
       </div>
     </div>
   </section>

@@ -7,6 +7,9 @@ summary: "We are based right here in Port Charlotte. We put in bathroom, kitchen
 order: 4
 city: "Port Charlotte"
 region: "FL"
+population: "60,625 (2020 Census)"
+nearby: ["punta-gorda", "north-port"]
+updatedAt: 2026-12-06
 faqs:
   - question: "Is Rock Solid Tile really based in Port Charlotte?"
     answer: "Yes. This is our home base. We don't drive in from out of the area. We have built our good name here over 30+ years."
@@ -25,15 +28,19 @@ faqs:
         <span class="hero-eyebrow">Licensed &amp; Insured · Free Estimates</span>
         <h1>Tile Installer in Port Charlotte, FL</h1>
         <p class="hero-lede">We are based right here in Port Charlotte. We put in bathroom, kitchen, floor, shower, and lanai tile. We do it all over the town we call home.</p>
-        <p class="last-updated">Last updated: August 12, 2026</p>
+        <p class="last-updated">Last updated: December 6, 2026</p>
         <div class="hero-actions">
-          <a class="btn btn-gold" href="tel:+19412298282">Call (941) 229-8282</a>
+          <a class="btn btn-gold" href="tel:+19412298282" data-cta="town_hero">Call (941) 229-8282</a>
           <a class="btn btn-outline" href="/schedule">Or Schedule A Later Call</a>
         </div>
         <div class="trust-badges">
           <span class="trust-badge">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="m9 12 2 2 4-4"></path></svg>
             Home Base: Port Charlotte
+          </span>
+          <span class="trust-badge">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="m9 12 2 2 4-4"></path></svg>
+            30+ Years · 1,000+ Jobs
           </span>
         </div>
       </div>
@@ -46,7 +53,9 @@ faqs:
         <div class="content-block">
           <h2>Tile Installation From Your Local Crew</h2>
           <p>This town is not just a place we serve. It is our home base. Our crew lives and works here. So we know the canals, the older neighborhoods, and the new homes firsthand. And we're never far away when you need us.</p>
-          <p>Of all of Southwest Florida, we have done the most tile work here. We work in canal homes near the Peace River. We work inland in places like Deep Creek and Gulf Cove. Homes on the water here often need tile and grout that handle damp air. Slabs near the canals need a careful look too. In older Port Charlotte neighborhoods, we do lots of whole-home floors. For those, we use tough, easy-care porcelain and LVP. We're local, so setting times and coming back are simple. We're never far from your home.</p>
+          <p>Of all of Southwest Florida, we have done the most tile work here. We work in canal homes near the Peace River and Charlotte Harbor. We work in Murdock, Harbour Heights, Deep Creek, and Gulf Cove too. Homes on the water here often need tile and grout that handle damp air. Slabs near the canals need a careful look too. In older Port Charlotte neighborhoods, we do lots of whole-home floors. For those, we use tough, easy-care porcelain and LVP. We're local, so setting times and coming back are simple. We're never far from your home.</p>
+          <p>Port Charlotte is home to about 60,000 people. Most of the town was built from the late 1950s on. One big builder laid out the streets, the lots, and many of the canals. So lots of homes here are block homes on a concrete slab. A slab is a good base for tile. But an old slab can have cracks or low spots. We check it and level it before any tile goes down.</p>
+          <p>Storms have hit this town hard. Charley came in 2004. Ian came in 2022. Many homes here got new floors and baths after those storms. Porcelain tile is a good pick for our damp air. It does not soak up water, and it is easy to clean.</p>
           <p>Our own crew does all the work on each job in Port Charlotte. We tear out, prep, lay out, set, and grout. You get a clear, written list of the work before we start.</p>
           <p>Planning a bathroom in Port Charlotte? Our <a href="/blog/bathroom-remodel-cost-port-charlotte">bathroom remodel cost guide</a> shows typical price ranges here. Our <a href="/blog/tub-to-shower-conversion-port-charlotte">tub-to-shower conversion guide</a> explains walk-in and curbless showers.</p>
         </div>
@@ -59,7 +68,7 @@ faqs:
       <h2>Questions About Your Port Charlotte Tile Project?</h2>
       <p>Call us or ask for an estimate online. Ask us anything about tile work in Port Charlotte. We're happy to help.</p>
       <div class="cta-actions">
-        <a class="btn btn-gold" href="tel:+19412298282">Call (941) 229-8282</a>
+        <a class="btn btn-gold" href="tel:+19412298282" data-cta="town_body">Call (941) 229-8282</a>
         <a class="btn btn-outline" href="/schedule">Or Schedule A Later Call</a>
       </div>
     </div>
@@ -142,7 +151,7 @@ faqs:
         </a>
       </div>
       <div class="section-cta">
-        <a class="btn btn-gold" href="tel:+19412298282">Call (941) 229-8282</a>
+        <a class="btn btn-gold" href="tel:+19412298282" data-cta="town_body">Call (941) 229-8282</a>
         <a class="btn btn-primary" href="/schedule">Or Schedule A Later Call</a>
       </div>
     </div>
@@ -164,7 +173,11 @@ faqs:
         </details>
         <details class="faq-item">
           <summary>Are your tile estimates in Port Charlotte free?</summary>
-          <p>Yes. Each estimate in Port Charlotte is free. It comes with a written quote. Call <a href="tel:+19412298282">(941) 229-8282</a> or ask for an estimate online to get started.</p>
+          <p>Yes. Each estimate in Port Charlotte is free. It comes with a written quote. Call <a href="tel:+19412298282" data-cta="town_body">(941) 229-8282</a> or ask for an estimate online to get started.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How much does a bathroom remodel cost in Port Charlotte?</summary>
+          <p>A bathroom remodel typically runs $7,000–$15,000. These are typical ranges, not exact prices. Each Port Charlotte estimate is free. It comes with a written quote that sets the cost for your bathroom. Call <a href="tel:+19412298282" data-cta="town_body">(941) 229-8282</a> to get started.</p>
         </details>
       </div>
     </div>
@@ -208,7 +221,7 @@ faqs:
       <h2>Ready to Start Your Port Charlotte Tile Project?</h2>
       <p>Get a free estimate from a licensed tile crew in Southwest Florida. You never have to hire us.</p>
       <div class="cta-actions">
-        <a class="btn btn-gold" href="tel:+19412298282">Call (941) 229-8282</a>
+        <a class="btn btn-gold" href="tel:+19412298282" data-cta="town_body">Call (941) 229-8282</a>
         <a class="btn btn-outline" href="/schedule">Or Schedule A Later Call</a>
       </div>
     </div>
@@ -217,7 +230,7 @@ faqs:
     <div class="container">
       <div class="content-block">
         <h2>Tile Installation in Port Charlotte, FL: Your Local Port Charlotte Tile Contractor</h2>
-        <p>We are a licensed and insured tile installer. We are based right here in Port Charlotte, FL. It is our home base. For more than 30 years, we have built our good name here. That includes all of Charlotte County. Have you searched for a "tile installer in Port Charlotte"? Or a "Port Charlotte tile contractor near me"? Maybe a "bathroom remodel Port Charlotte" or a "tile flooring company Port Charlotte FL"? Our family-owned crew puts in tile all over Port Charlotte, Deep Creek, and Gulf Cove. We work in the canal neighborhoods nearby too. We are a local Port Charlotte company. We know the slab homes here better than anyone. We know the homes on the water and the after-storm remodels too.</p>
+        <p>We are a licensed and insured tile installer. We are based right here in Port Charlotte, FL. It is our home base. For more than 30 years, we have built our good name here. That includes all of Charlotte County. Have you searched for a "tile installer in Port Charlotte"? Or a "Port Charlotte tile contractor near me"? Maybe a "bathroom remodel Port Charlotte" or a "tile flooring company Port Charlotte FL"? Our family-owned crew has done 1,000+ tile jobs. We put in tile all over Port Charlotte, Deep Creek, and Gulf Cove. We work in the canal neighborhoods nearby too. We are a local Port Charlotte company. We know the slab homes here well. We know the homes on the water and the after-storm remodels too.</p>
         <p>In Port Charlotte, we put in bathroom tile and custom shower tile. We do kitchen tile and backsplashes. We put in floor tile: porcelain, ceramic, stone, and LVP. We do lanai and pool deck tile too. Do you need a Port Charlotte bathroom remodel or whole-home tile floors? Do you want a custom walk-in shower or a new kitchen backsplash? We are the local Port Charlotte tile crew to call.</p>
         <h3>Tile Services in Port Charlotte</h3>
         <ul>
@@ -227,29 +240,23 @@ faqs:
           <li>Floor tile: porcelain, ceramic, stone, and LVP</li>
           <li>Lanai, patio, and pool deck tile for Port Charlotte canal homes</li>
         </ul>
-        <p>We are your local, top-rated, 5-star Port Charlotte tile contractor. We are licensed and insured. Each tile job in Port Charlotte gets a free estimate. Call (941) 229-8282 to book your free Port Charlotte tile estimate today.</p>
+        <p>We are your local Port Charlotte tile contractor. We are 5-star rated on Google. We are licensed and insured. Each tile job in Port Charlotte gets a free estimate. Call (941) 229-8282 to book your free Port Charlotte tile estimate today.</p>
       </div>
     </div>
   </section>
 
-## Bathroom & Shower Tile in Port Charlotte
-
-Planning a bathroom remodel in Port Charlotte? We do the shower and the rest of the room.
-
-- **Tub-to-shower conversions:** we replace an old tub with a tiled walk-in shower.
-- **Curbless showers:** a shower with no step at the entry.
-- **Custom showers:** wall shelves for storage and seats to sit on.
-- **Sealing out water:** our own crew does it. We also do the tear-out, setting and grout.
-
-Learn more on our [shower tile installation](/services/shower-tile-installation) page. Or see our [bathroom tile installation](/services/bathroom-tile-installation) page for floors and tub walls. Each Port Charlotte estimate is free. It comes with a written quote. Call (941) 229-8282 to get started.
-
 ## Bathroom Remodels and Custom Showers in Port Charlotte
 
-We put in bathroom tile, tub walls, and custom showers for people in Port Charlotte. Our showers can have wall shelves and seats. We also offer [tub-to-shower conversions and curbless showers](/services/shower-tile-installation). Our own crew does the sealing. See more about our [bathroom tile installation](/services/bathroom-tile-installation) work. Or read our [shower tile installation guide](/blog/shower-tile-installation-guide) before you plan your project.
+Lots of homes in Port Charlotte are decades old. Their bathrooms are often ready for new tile. We do the shower and the rest of the room.
+
+- **Tub-to-shower swaps:** we take out an old tub and build a tiled walk-in shower.
+- **Curbless showers:** a shower with no step at the door.
+- **Custom showers:** wall shelves for storage and seats to sit on.
+- **Sealing out water:** our own crew does it. We also do the tear-out, setting, and grout.
 
 Typical cost ranges:
 
 - Bathroom remodel: $7,000–$15,000
 - Custom shower: $4,000–$10,000
 
-These are typical ranges, not exact prices. A free written quote sets your cost after we see your bathroom. Call (941) 229-8282 to ask for your free estimate.
+These are typical ranges, not exact prices. A free written quote sets your cost after we see your bathroom. See our [shower tile installation](/services/shower-tile-installation) page. For floors and tub walls, see our [bathroom tile installation](/services/bathroom-tile-installation) page. Read our [shower tile installation guide](/blog/shower-tile-installation-guide) before you plan. Call (941) 229-8282 to ask for your free estimate.
