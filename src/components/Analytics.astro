@@ -3,16 +3,25 @@ interface Props {
   id: string;
 }
 const { id } = Astro.props;
+import { site } from '../lib/site';
+// GA4 loads only on the live domain. Test runs on localhost, 127.0.0.1 and Netlify preview URLs had sent about a quarter of all the
+// events this property ever got (430 from localhost alone by 2026-12-06), which skews the numbers Hubert reports. (2026-12-06)
+const host = new URL(site.site.url).hostname.replace(/^www\./, '');
 ---
 
-<script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${id}`}></script>
-<script is:inline define:vars={{ id }}>
+<script is:inline define:vars={{ id, host }}>
   window.dataLayer = window.dataLayer || [];
   // Astro wraps a script that uses define:vars in a function, so a plain `function gtag` would be private to it. The pages' phone-click and
   // form events check for a global gtag, and without this they never fire. Assigning to window makes it global.
   window.gtag = function gtag() {
     window.dataLayer.push(arguments);
   };
-  gtag('js', new Date());
-  gtag('config', id);
+  if (location.hostname === host || location.hostname === 'www.' + host) {
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    gtag('config', id);
+  }
 </script>

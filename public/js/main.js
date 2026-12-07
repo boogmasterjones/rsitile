@@ -227,6 +227,13 @@
     var sec = a.closest("section[id], header, footer, nav");
     var label = a.getAttribute("data-cta") || (sec ? (sec.id || sec.tagName.toLowerCase()) : "content");
     gtagEvent("call_click", { event_category: "engagement", event_label: (location.pathname.replace(/\W+/g, "_") + "_" + label).replace(/^_+/, "") });
+    // gtag.js holds events for about 5 seconds before it sends them, and only sends early when the page unloads (pagehide). A phone
+    // tap on a tel: link opens the dialer without unloading the page, so the browser froze or closed the tab first and the
+    // call_click never reached GA4 (0 ever on rsitile.com, while quote_form_submit, which leaves the page, did arrive).
+    // A pagehide signal on window makes gtag send what it holds right away, by beacon (tested: ~13 ms instead of 5 s). (2026-12-06)
+    if (typeof w.gtag === "function") {
+      try { w.dispatchEvent(typeof PageTransitionEvent === "function" ? new PageTransitionEvent("pagehide", { persisted: true }) : new Event("pagehide")); } catch (err) { /* old browser: the event still goes in the normal batch */ }
+    }
   });
 
   /* ---------- Calendly: loaded only when someone opens or reaches it ---------- */
