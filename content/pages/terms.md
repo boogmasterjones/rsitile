@@ -6,15 +6,15 @@ path: "/terms"
 ---
 
 <section class="hero page-hero">
-    <div class="container">
-      <div class="page-hero-inner">
-        <span class="hero-eyebrow">Last updated October 2026</span>
-        <h1>Terms of Service</h1>
-      </div>
-    </div>
-  </section>
-  <section class="section">
-    <div class="container legal-body" style="max-width:820px">
+<div class="container">
+<div class="page-hero-inner">
+<span class="hero-eyebrow">Last updated October 2026</span>
+<h1>Terms of Service</h1>
+</div>
+</div>
+</section>
+<section class="section">
+<div class="container legal-body" style="max-width:820px">
 
 By using this website or contacting Rock Solid Tile ("we," "us," or "our") you agree to these terms.
 
@@ -43,5 +43,5 @@ The content on this site is ours and is for your personal, non-commercial use. W
 
 Rock Solid Tile, (941) 229-8282, info@rsitile.com.
 
-    </div>
-  </section>
+</div>
+</section>

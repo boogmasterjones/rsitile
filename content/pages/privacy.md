@@ -6,15 +6,15 @@ path: "/privacy"
 ---
 
 <section class="hero page-hero">
-    <div class="container">
-      <div class="page-hero-inner">
-        <span class="hero-eyebrow">Last updated October 2026</span>
-        <h1>Privacy Policy</h1>
-      </div>
-    </div>
-  </section>
-  <section class="section">
-    <div class="container legal-body" style="max-width:820px">
+<div class="container">
+<div class="page-hero-inner">
+<span class="hero-eyebrow">Last updated October 2026</span>
+<h1>Privacy Policy</h1>
+</div>
+</div>
+</section>
+<section class="section">
+<div class="container legal-body" style="max-width:820px">
 
 This Privacy Policy describes how Rock Solid Tile ("we," "us," or "our") collects, uses and protects your personal information when you use our website, call us, text us or request an estimate.
 
@@ -44,5 +44,5 @@ You can ask us to correct or delete the details we hold about you, and you can o
 
 Rock Solid Tile, (941) 229-8282, info@rsitile.com.
 
-    </div>
-  </section>
+</div>
+</section>
