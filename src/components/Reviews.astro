@@ -6,8 +6,13 @@
 import Icon from './Icon.astro';
 import data from '../../data/reviews.json';
 
-// "5-star rated on Google" only while the live Google rating is 5.0 (owner rule 2026-11-07).
-const defaultIntro = data.rating.value === '5.0' ? '5-star rated on Google. Real reviews from real customers.' : 'Real reviews from real customers on Google.';
+// "5-star rated on Google" only while the live Google rating is 5.0 (owner rule 2026-11-07). The words sit in their own
+// [data-rv-five] span, so /reviews-live.js hides them by itself if the live rating ever drops below 5.0.
+const fiveStar = data.rating.value === '5.0';
+const defaultIntro = fiveStar ? '5-star rated on Google. Real reviews from real customers.' : 'Real reviews from real customers on Google.';
+// The newest real Google reviews (word for word, no dates) wait inside a closed "See more" box under the cards;
+// /reviews-live.js adds any newer ones from Hubert after load. A closed <details> takes no room, so nothing shifts.
+const extra = data.extra;
 
 interface Props { variant?: 'full' | 'compact'; ids?: string[]; heading?: string; intro?: string; id?: string; tone?: 'stone' | 'ivory' | 'white' }
 const { variant = 'full', ids, heading = 'What People in Southwest Florida Say', intro = defaultIntro, id = 'reviews', tone = variant === 'compact' ? 'white' : 'stone' } = Astro.props;
@@ -25,15 +30,15 @@ const headId = `${id}-h`;
         <h2 id={headId}>{heading}</h2>
         <span class="rule"></span>
       </div>
-      <p data-rv style="--d:2">{intro}</p>
+      <p data-rv style="--d:2">{fiveStar && intro === defaultIntro ? <><span data-rv-five>5-star rated on Google. </span>Real reviews from real customers.</> : intro}</p>
     </div>
     {variant === 'full' ? (
       <div class="rev-layout">
         <aside class="score" aria-label="Google rating" data-rv>
           <span class="label">Google rating</span>
-          <span class="big">{rating.value}</span>
+          <span class="big" data-rv="rating">{rating.value}</span>
           <span class="stars" role="img" aria-label="5 out of 5 stars"><i style="--s:0"></i><i style="--s:1"></i><i style="--s:2"></i><i style="--s:3"></i><i style="--s:4"></i></span>
-          <p>From <b>{rating.count} Google reviews</b>.</p>
+          <p>From <b><span data-rv="count">{rating.count}</span> Google reviews</b>.</p>
           <a class="btn btn-call" href={rating.url} target="_blank" rel="noopener">Read More Reviews on Google<Icon name="arrow" /></a>
         </aside>
         <div class="masonry">
@@ -51,11 +56,11 @@ const headId = `${id}-h`;
     ) : (
       <>
         <aside class="score" aria-label="Google rating" data-rv>
-          <span class="big">{rating.value}</span>
+          <span class="big" data-rv="rating">{rating.value}</span>
           <div>
             <span class="stars" role="img" aria-label="5 out of 5 stars"><i style="--s:0"></i><i style="--s:1"></i><i style="--s:2"></i><i style="--s:3"></i><i style="--s:4"></i></span>
           </div>
-          <p>On Google, from <b>{rating.count} reviews</b>.</p>
+          <p>On Google, from <b><span data-rv="count">{rating.count}</span> reviews</b>.</p>
           <a class="btn btn-call" href={rating.url} target="_blank" rel="noopener">Read More Reviews on Google<Icon name="arrow" /></a>
         </aside>
         <div class="rev-grid">
@@ -71,5 +76,20 @@ const headId = `${id}-h`;
         <button class="btn btn-line rev-more" type="button" data-rev-more hidden>Show all {list.length} reviews</button>
       </>
     )}
+    <details class="rv-more" data-rv-more>
+      <summary class="btn btn-line">See more Google reviews</summary>
+      <div class="rv-extra" data-rv-extra>
+        {extra.map((r) => (
+          <article class="rcard">
+            <span class="glare"></span><span class="mark corner" aria-hidden="true"></span>
+            <span class="rs" role="img" aria-label={`${r.stars} out of 5 stars`}>{[0, 1, 2, 3, 4].map((k) => <i style={k < r.stars ? undefined : 'opacity:.25'}></i>)}</span>
+            <blockquote>{r.text}</blockquote>
+            <div class="who"><span class="av" aria-hidden="true">{r.name[0]}</span><span><b>{r.name}</b> · Google review</span></div>
+          </article>
+        ))}
+        <a class="btn btn-umber rv-all" href={rating.url} target="_blank" rel="noopener"><span>Read all <span data-rv="count">{rating.count}</span> reviews on Google</span><Icon name="arrow" /></a>
+      </div>
+      <template data-rv-tpl><article class="rcard"><span class="glare"></span><span class="mark corner" aria-hidden="true"></span><span class="rs" role="img" aria-label="5 out of 5 stars" data-rv-stars><i></i><i></i><i></i><i></i><i></i></span><blockquote data-rv-text></blockquote><div class="who"><span><b data-rv-name></b> · Google review</span></div></article></template>
+    </details>
   </div>
 </section>

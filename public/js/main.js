@@ -60,7 +60,8 @@
   onScroll();
 
   /* ---------- scroll-in reveals (only for blocks below the first screen, so nothing above the fold ever hides) ---------- */
-  var rvSel = "[data-rv], .section-head, .card, .area-card, .related-card, .faq-list, .why-item, .step, .material, .cta-band > .container, .two-col, .carousel, .post-card";
+  // Bare data-rv only: data-rv="count" / "rating" are the live review number hooks for /reviews-live.js, not reveal blocks.
+  var rvSel = "[data-rv=''], .section-head, .card, .area-card, .related-card, .faq-list, .why-item, .step, .material, .cta-band > .container, .two-col, .carousel, .post-card";
   if (IO) {
     var rvIO = new IntersectionObserver(function (es) {
       es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); rvIO.unobserve(e.target); } });

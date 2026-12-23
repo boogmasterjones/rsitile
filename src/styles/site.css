@@ -1126,3 +1126,15 @@ main > :is(h2,h3,p,ul,ol) a:not(.btn){color:var(--umber);text-decoration:underli
 .town-quote .form{box-shadow:0 0 0 1px var(--brass),0 40px 70px -34px rgba(35,26,15,.55)}
 @media (max-width:1180px){.town-quote .two-col{grid-template-columns:1fr;gap:36px}}
 @media (max-width:760px){.town-quote .content-block p{font-size:16.5px}.town-quote .q-list{display:none}.town-quote .q-call strong{font-size:32px}.town-quote .form{padding:28px 20px 24px}}
+
+/* ---------- reviews: closed "See more Google reviews" box under the cards (no JS needed; /reviews-live.js adds newer ones inside) ---------- */
+.rv-more{margin-top:28px;text-align:center}
+.rv-more>summary{list-style:none}
+.rv-more>summary::-webkit-details-marker{display:none}
+.rv-more>summary::marker{content:''}
+.rv-more>summary:focus-visible{outline:2px solid var(--umber);outline-offset:3px}
+.rv-extra{columns:3;column-gap:22px;margin-top:28px;text-align:left}
+.rv-extra blockquote{white-space:pre-line}
+.rv-all{column-span:all;display:flex;width:max-content;max-width:100%;margin:6px auto 0}
+@media (max-width:1180px){.rv-extra{columns:2}.rv-more{margin-top:12px}.rv-more>summary{display:flex;width:100%}}
+@media (max-width:760px){.rv-extra{columns:1}.rv-more>summary{width:100%;min-height:54px;font-size:16px}.rv-all{width:100%}}

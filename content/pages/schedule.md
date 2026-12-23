@@ -18,7 +18,7 @@ path: "/schedule"
           <a class="btn btn-outline" href="#book">Schedule a Call</a>
         </div>
       </div>
-      <div class="hero-facts" role="group" aria-label="At a glance"><div><b>30<small>+</small></b><span>Years in Business</span></div><div><b>1,000<small>+</small></b><span>Jobs Completed</span></div><div><b>{{rating.value}}<small>★</small></b><span>on Google from {{rating.count}} reviews</span></div><div><b>Free</b><span>in-home estimates with a written quote</span></div></div>
+      <div class="hero-facts" role="group" aria-label="At a glance"><div><b>30<small>+</small></b><span>Years in Business</span></div><div><b>1,000<small>+</small></b><span>Jobs Completed</span></div><div><b><span data-rv="rating">{{rating.value}}</span><small>★</small></b><span>on Google from <span data-rv="count">{{rating.count}}</span> reviews</span></div><div><b>Free</b><span>in-home estimates with a written quote</span></div></div>
     </div>
   </section>
   <section class="section section--navy" id="book">
